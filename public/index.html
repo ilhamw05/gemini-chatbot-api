@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Chat Assistant</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="theme-dark">
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-icon">AI</div>
+          <div>
+            <h1>Asisten Chat AI</h1>
+            <p>Ditenagai oleh Gemini</p>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <button id="theme-toggle" class="icon-btn" type="button" aria-label="Ubah tema">☀️</button>
+          <button id="regenerate-btn" class="icon-btn" type="button" aria-label="Buat ulang prompt terakhir">↻</button>
+          <button id="clear-chat" class="icon-btn" type="button" aria-label="Bersihkan chat">🗑️</button>
+        </div>
+      </header>
+
+      <main class="chat-window">
+        <div id="chat-box" class="chat-box" aria-live="polite"></div>
+      </main>
+
+      <footer class="composer-panel">
+        <form id="chat-form" class="chat-form">
+          <label class="sr-only" for="user-input">Pesan</label>
+          <textarea id="user-input" rows="1" placeholder="Tanyakan apa saja..." autocomplete="off"></textarea>
+          <button class="send-btn" type="submit" aria-label="Kirim pesan">➤</button>
+        </form>
+        <p class="hint">Enter untuk kirim · Shift + Enter untuk baris baru</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
